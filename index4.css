@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  background-color: lightseagreen;
+
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: white;
+  background: #020024;
+  background: linear-gradient(
+    270deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}
+.about {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.github {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.skills {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.learning {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.glossary {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.projects {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.contacts {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.connect {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.movetotop {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+.nav {
+  background-color: lightseagreen;
+  padding: 5px;
+  margin: 0px auto 25px;
+  border: 2px solid white;
+  border-radius: 15px;
+  color: black;
+  text-align: center;
+  width: 100%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+  position: fixed;
+}
+
+.header {
+  background-color: lightseagreen;
+  padding: 20px;
+  margin: 80px auto 25px;
+  border: 2px solid white;
+  border-radius: 25px;
+  color: black;
+  text-align: center;
+  width: 50%;
+  align: center;
+  box-shadow: 20px 20px 50px black;
+}
+
+.nav1 {
+  display: inline;
+  padding: 5px;
+  font-size: 20px;
+  margin: 20px;
+}
